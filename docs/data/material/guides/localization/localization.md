@@ -68,7 +68,7 @@ The [Data Grid and Data Grid Pro](/x/react-data-grid/) components have their own
 | Indonesian              | id-ID               | `idID`      |
 | Italian                 | it-IT               | `itIT`      |
 | Japanese                | ja-JP               | `jaJP`      |
-| Khmer                   | kh-KH               | `khKH`      |
+| Khmer                   | km-KH               | `kmKH`      |
 | Kazakh                  | kk-KZ               | `kkKZ`      |
 | Korean                  | ko-KR               | `koKR`      |
 | Kurdish (Central)       | ckb                 | `kuCKB`     |
@@ -102,7 +102,7 @@ The [Data Grid and Data Grid Pro](/x/react-data-grid/) components have their own
 
 <!-- #target-branch-reference -->
 
-You can [find the source](https://github.com/mui/material-ui/blob/master/packages/mui-material/src/locale/index.ts) in the GitHub repository.
+You can [find the source](https://github.com/mui/material-ui/blob/v10.x/packages/mui-material/src/locale/index.ts) in the GitHub repository.
 
 To create your own translation, or to customize the English text, copy this file to your project, make any changes needed and import the locale from there.
 
